@@ -10,15 +10,6 @@ test("Login Using Excel data",async({page})=>{
     const password = await readData(filePath, 1, 2, 2);
     await page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
     await page.getByRole("textbox",{name:"Username"}).fill(username);
-    await page.waitForTimeout(3000);
     await page.getByRole("textbox",{name:"Password"}).fill(password);
-    await page.waitForTimeout(3000);
     await page.getByRole("button",{name:"Login"}).click();
-    await page.waitForTimeout(5000);
-
-
-
-
-
-
 })
