@@ -9,7 +9,7 @@ test.beforeEach("BeforeEach",async({page})=>{
         await page.getByPlaceholder("Enter your name").fill("Test User");
         await page.getByPlaceholder("Enter Your Email").fill("test.user@example.com");
         await page.getByRole("button",{name:"Register"}).click();
-        console.log("BEforEach")
+        console.log("BeforeEach")
 })
 test("Verify Registration", async ({ page }) => {
     console.log("Executing Test Case");
