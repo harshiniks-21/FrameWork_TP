@@ -1,6 +1,6 @@
 import{test,expect} from '@playwright/test'
 
-test("Login with Env Credentials",async({page})=>{
+test.only("Login with Env Credentials",async({page})=>{
     
     await page.goto(process.env.TEST_BASEURL);
     await page.getByPlaceholder("Username").fill(process.env.TEST_USERNAME);

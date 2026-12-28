@@ -1,7 +1,7 @@
 // @ts-check
 import { defineConfig, devices } from '@playwright/test';
-import dotenv from 'dotenv';
-dotenv.config({ path: './qa.env' });
+//import dotenv from 'dotenv';
+//dotenv.config({ path: './qa.env' });
 /**
  * Read environment variables from file.
  * https://github.com/motdotla/dotenv
@@ -14,7 +14,7 @@ dotenv.config({ path: './qa.env' });
  * @see https://playwright.dev/docs/test-configuration
  */
 export default defineConfig({
-  //globalSetup: './tests/customfixture/setup.js',
+  globalSetup: './tests/TTACART/tta.js',
   testDir: './tests',
   /* Run tests in files in parallel */
   fullyParallel: true,
@@ -30,7 +30,7 @@ export default defineConfig({
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
     //  baseURL: 'https://opensource-demo.orangehrmlive.com',
-    //  storageState: "storageState.json",
+    storageState: "TTAstorage.json",
     headless: false,
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on',
